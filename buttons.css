@@ -1,0 +1,351 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: gray;
+    font-family: tahoma;
+}
+
+#wrapper{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction:column;
+}
+
+/* button-1 starts */
+
+.btn1{
+    font-size:18px;
+    font-weight: bold;
+    width: 200px;
+    height: 50px;
+    background: white;
+    border: 4px solid rgb(113, 170, 212);
+    color: black;
+    border-radius: 10px;
+    box-shadow: -2px 2px 5px rgba(0, 0, 0, 0.5); 
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+/* for btn1 */
+.btn1::before{
+    content: '';
+    width: 100%;
+    height: 100%;
+    background: black;
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    transform:translateX(-100%);
+    transition: 0.5s all ease;
+}
+.btn1:hover::before{
+    transform:translateX(0%);
+}
+
+.btn1:hover{
+    color: rgb(113, 170, 212);
+    background-color: white;
+}
+
+
+/* Designing for button-2*/
+.btn2{
+    font-size: 18px;
+    font-weight: bold;
+    width: 200px;
+    height: 50px;
+    background:white;
+    border: 4px solid white;
+    border-radius: 10px;
+    box-shadow: -2px 2px 5px rgba(0, 0, 0, 0.5);
+    color: #006770;
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.btn2::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #006770;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    transform: translateX(-100%);
+    transition: 0.5s all ease;
+}
+
+.btn2:hover{
+    color: white;
+    background-color: white;
+
+}
+
+.btn2:hover::before{
+    transform: translateX(-40%);
+}
+
+.btn2::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #006770;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    transform: translateX(100%);
+    transition: 0.5s all ease;
+}
+
+.btn2:hover{
+    color: white;
+    background-color: white;
+}
+
+.btn2:hover::after{
+    transform: translateX(40%);
+}
+
+ /* button-2 end */
+
+ /* button-3 starts */
+
+ .btn3{
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(217, 148, 242);
+    background: rgb(217, 148, 242);
+    width: 200px;
+    height: 50px;
+    border: 4px solid rgb(217, 148, 242);
+    border-radius: 10px;
+    box-shadow: -2px 2px 5px rgba(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    cursor: pointer;
+ }
+
+ .btn3::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background:  rgb(54, 18, 66);
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transform: translateX(-40%);
+    transition: 0.5s all ease;
+ }
+
+ .btn3:hover{
+    color: rgb(54, 18, 66);
+ }
+
+ .btn3:hover::before{
+    transform: translateX(-100%);
+ }
+
+ .btn3::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background:  rgb(54, 18, 66);
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transform: translateX(40%);
+    transition: 0.5s all ease;
+
+ }
+
+ .btn3:hover{
+    color: rgb(54, 18, 66);
+ }
+
+ .btn3:hover::after{
+    transform: translateX(100%);
+ }
+
+ /* button-4 starts */
+
+ .btn4{
+    font-size: 18px;
+    font-weight: bold;
+    color: #fe6807;
+    background: #fe6807;
+    width: 200px;
+    height: 50px;
+    border: 4px solid #fe6807;
+    border-radius: 10px;
+    box-shadow: -2px 2px 5px rgba(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    cursor: pointer;
+ }
+
+ .btn4::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #09080d;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transform: translateY(-40%);
+    transition: 0.5s all ease;
+ }
+
+ .btn4:hover{
+    color: #09080d;
+    border-color: #09080d;
+ }
+
+ .btn4:hover::before{
+    transform: translateY(-110%);
+ }
+
+ .btn4:after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #09080d;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transform: translateY(40%);
+    transition: 0.5s all ease;
+
+ }
+
+ .btn4:hover{
+    color: #09080d;
+    border-color: #09080d;
+ }
+
+ .btn4:hover::after{
+    transform: translateY(110%); 
+ }
+
+
+  /* button-5 starts */
+
+  .btn5{
+    font-size: 18px;
+    font-weight: bold;
+    color: #006767;
+    background:#75dad7;
+    width: 200px;
+    height: 50px;
+    border: 4px solid #006767;
+    border-radius: 10px;
+    box-shadow: -2px 2px 5px rgba(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    cursor: pointer;
+ }
+
+ .btn5::before{
+    content: '';
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    background:  #006767;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transform: translateX(-100%);
+    transition: 0.5s all ease;
+ }
+
+ .btn5:hover{
+    color: #75dad7;
+    border-color: #75dad7;
+ }
+
+ .btn5:hover::before{
+    transform: translateX(0%) rotate(180deg);
+ }
+
+ .btn5:after{
+    content: '';
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    background:  #006767;
+    top: 0;
+    left: 50%;
+    z-index: -1;
+    transform: translateX(100%);
+    transition: 0.5s all ease;
+
+ }
+
+ .btn5:hover{
+    color: #75dad7;
+    border-color: #75dad7;
+ }
+
+ .btn5:hover::after{
+    transform: translateX(0%) rotate(-180deg); 
+ }
+
+ /* buton-6 starts */
+ 
+ .btn6{
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffc01d;
+    background: #06070a;
+    width: 200px;
+    height: 50px;
+    border: 4px solid #ffc01d;
+    border-radius: 10px;
+    box-shadow: -2px 2px 5px rgba(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    cursor: pointer;
+ }
+
+ .btn6::before{
+    content: '';
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: #ffc01d;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    border-radius: 50%;
+    transform: translateX(0%) translatey(-39%) scale(0%);
+    transition: 0.5s all ease;
+ }
+
+ .btn6:hover{
+    color: #06070a;
+    border-color: #06070a;
+ }
+
+ .btn6:hover::before{
+    transform: translateX(-2.5%) translateY(-40%) scale(100%);
+ }
